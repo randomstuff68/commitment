@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Your Commitment</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      font-family: "Times New Roman", serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: red;
+      overflow-x: hidden;
+    }
+
+    .search-container {
+      width: 60%;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    input {
+      width: 100%;
+      padding: 15px;
+      background: transparent;
+      border: 3px solid red;
+      outline: none;
+      color: red;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    .hidden-text {
+      display: none;
+      text-align: center;
+      color: red;
+      font-size: 20px;
+
+      margin-bottom: 10px;
+
+      white-space: pre-line;
+      word-break: break-word;
+      overflow-wrap: break-word;
+
+      max-height: 120px;
+      overflow-y: auto;
+    }
+
+    .hidden-image {
+      display: none;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .hidden-image img {
+      max-width: 300px;
+      border: 2px solid red;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 48px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="search-container">
+
+    <!-- IMAGE -->
+    <div id="secretImageContainer" class="hidden-image">
+      <img id="secretImage" src="" alt="secret">
+    </div>
+
+    <!-- TEXT -->
+    <div id="secretMessage" class="hidden-text"></div>
+
+    <!-- SEARCH BAR -->
+    <input type="text" id="searchBar">
+
+    <h1>TEST YOUR COMMITMENT.</h1>
+
+  </div>
+
+  <script>
+    const input = document.getElementById("searchBar");
+    const message = document.getElementById("secretMessage");
+    const img = document.getElementById("secretImage");
+    const container = document.getElementById("secretImageContainer");
+
+    input.addEventListener("input", function() {
+      const value = input.value; // makes the search btar thing case sensitive (do value.toLowerCase(); if no case sensive)
+
+      message.style.display = "none";
+      container.style.display = "none";
+      img.src = "";
+
+      // codes go here or somethin
+      if (value === "TREE OF LIFE") {
+        img.src = "https://i.imgur.com/qe0uTMk.png"; // replace with your link
+        container.style.display = "block";
+      } 
+      else if (value === "CRIMSON SEED") {
+        img.src = "https://i.imgur.com/qe0uTMk.png"; // replace with your link
+        container.style.display = "block";
+      } 
+      else if (value === "THE HEAD") {
+        message.textContent = "4KFvXttnRuaEJFDkfVVkybsDcj4cfph5voYt23U3GTAzEzGAnmhA6Vrp3JD2CPN4p2WwkmuSJ5ztWSPmRbYjGZ3GD29TQJCaF9LHNEJwTVNfnz9cKsGqqgw2dNjT2Fz3vfmDmwz9VLzBELbHNYEUmYp5yajb76VBhSdvQUfCvWqAbsQ6AKBPoAg73mJkNBWxUxDJ7PUHuWXdtXjQuzfgZSvjSkPLkZ9XAfmgTq6hS1gU3szw98AJpDKxadcQMnvwDVqXvgjm8VdWHnXB6ZgkgRpZowetBLtaudqGJzQ7xsaa9gTdYYSCKS2ai1N7SAhGHfnn9eFkeNaxGDLCt1nBhbLijq1o5wusFaV4PuWaGoa84XGVjPxk4ptJNRMRvdhevxLokHECFhGiGWsJGCCeJXUvXDmKmUWsxJC3gewDBSEDaNYBYKx8P2YJFkP6d3cvUwc1Q5Nhm2rxYrghD9o6WPrYBxdNbMc9h6sM4RqwEAoF8dMWychKobDax88rUfXwAVrMx8VMCfw2XtzWDTsTbfFh3euTuP8jfNCyRjzKgXCLtJ1hZVZHngGmdfzjJ2b4e7aKQr21XNK9HuuZJJTVfNQ85UQsq8wdYdTH6qpZUaQXQeFmAFXAWdqkfn9WaHsewAZ9Za1awuDGj8VY";
+        message.style.display = "block";
+      } 
+      else if (value === "OVERSEER") {
+        message.textContent = "12202775222747747310510118093556854715102780516838955678682988770220600266443722033342616994477497362122604632267999735566902347738638027428889749066580574251130901533297246620483490744854431343873785865480556541377450658449876610449771700847371429283579098338098487752354123899149498941558706941474840399906930878098663075760300371189380661506645858413055233233486996085210653170912992829634653109678181888490857263797696469527500840635295504133866711353451807682549660975934893920064049972392896104850710915073567602172424784547487331019489745775879423981945945685698484747076195543697813627681679656275440409018917237460959995291522533583807876957273186806982369252274573573899829389505799588720790154043020602451581414000651624817637165475159355899797152880808498653366083664523136810645554818861705064114449434965880926716393559867332023773095284862261688066741064384604277841935414024041670750966462291050510117817626519074082662399228794966284999096294957921954401597681725284826944594772314";
+        message.style.display = "block";
+      }
+      else if (value === "CHAOS") {
+        message.textContent = "A GOOD CONTRIBUTOR TO THE TREE OF LIFE";
+        message.style.display = "block";
+      }
+      else if (value === "END") {
+        message.textContent = "WEAK";
+        message.style.display = "block";
+      }
+      else if (value === "CORE") {
+        message.textContent = "A FRAUD WHO HIDES BEHIND PRAYERS";
+        message.style.display = "block";
+      }
+      else if (value === "KYUSAI") {
+        message.textContent = "Revelations 13:4\nAnd they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?";
+        message.style.display = "block";
+      }
+      else if (value === "CAIN") {
+        message.textContent = "THE FORGOTTEN SON OF CORE";
+        message.style.display = "block";
+      }
+      else if (value === "ALIF") {
+        message.textContent = "THE ONE WHO STOLE HIS DREAM";
+        message.style.display = "block";
+      }
+      else if (value === "test3") {
+        message.textContent = "die";
+        message.style.display = "block";
+      }
+      else {
+        message.style.display = "none";
+      }
+    });
+  </script>
+
+</body>
+</html>
